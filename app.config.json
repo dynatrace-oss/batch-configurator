@@ -1,0 +1,30 @@
+{
+  "environmentUrl": "https://playground.apps.dynatrace.com",
+  "app": {
+    "name": "Batch Configurator",
+    "version": "0.0.0",
+    "description": "save & apply settings configurations to multiple entities",
+    "id": "dynatrace.batch.configurator",
+    "scopes": [
+      { "name": "settings:objects:read", "comment": "Read Entity Settings" },
+      { "name": "settings:objects:write", "comment": "Write Entity Settings" },
+      { "name": "settings:schemas:read", "comment": "Read Settings Schemas" },
+      {
+        "name": "storage:bizevents:read",
+        "comment": "Allows to query configurations list from bizevents table"
+      },
+      {
+        "name": "storage:events:write",
+        "comment": "Allows to ingest bizEvents"
+      },
+      {
+        "name": "storage:entities:read",
+        "comment": "Query Entities from grail"
+      },
+      {
+        "name": "storage:buckets:read",
+        "comment": "Allows the Read data/records from Grail buckets"
+      }
+    ]
+  }
+}
